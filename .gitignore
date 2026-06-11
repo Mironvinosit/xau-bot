@@ -1,0 +1,8 @@
+# Never commit real API keys
+config.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
